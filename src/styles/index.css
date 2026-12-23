@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Noto Sans Tamil", "Inter", system-ui, sans-serif;
+
+  --color-aubergine: #44243D;
+  --color-aubergine-light: #5C3353;
+  --color-aubergine-dark: #2E1729;
+  --color-burnt-orange: #C45D28;
+  --color-burnt-orange-hover: #AA4E1F;
+  --color-warm-cream: #FAF6EE;
+  --color-olive: #657747;
+  --color-charcoal: #303039;
+  --color-amber: #D69A33;
+}
+
+:root {
+  --bg: #F8F7F4;
+  --surface: #FFFFFF;
+  --surface-elevated: #FAF6EE;
+  --text-primary: #25252D;
+  --text-secondary: #6B6B76;
+  --border: #E8E4DE;
+  --sidebar-bg: #2E1729;
+  --sidebar-surface: #44243D;
+  --sidebar-text: #F5F0EC;
+  --sidebar-muted: #CBBCC9;
+  --accent: #C45D28;
+  --accent-soft: #FDF2EC;
+}
+
+.dark {
+  --bg: #19171D;
+  --surface: #26232C;
+  --surface-elevated: #302C38;
+  --text-primary: #F5F0EC;
+  --text-secondary: #B8AFBA;
+  --border: #3B3645;
+  --sidebar-bg: #141118;
+  --sidebar-surface: #2A1B27;
+  --sidebar-text: #F5F0EC;
+  --sidebar-muted: #A99BA8;
+  --accent: #D66F38;
+  --accent-soft: #3B241A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.legendary-credit-gradient {
+  background: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 110, 120, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 110, 120, 0.55);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
